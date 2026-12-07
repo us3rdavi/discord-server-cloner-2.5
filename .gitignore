@@ -3,3 +3,6 @@ bypass.ts
 pnpm-lock.yaml
 666.json
 node_modules
+
+# Local environment configuration
+.env
